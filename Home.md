@@ -1,4 +1,4 @@
-Welcome to the SensorNode wiki!
+Welcome to the GreenSensorNode wiki!
 
 Idea is_>
 1. Temperature and humidity data acquisition (I2C)
