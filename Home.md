@@ -8,6 +8,6 @@ Idea is_>
 5. Create an app to be able to send and receive data from application server
 
 Hardware choice is done
-1. Lora Sensor Node-LSN50
+1. Lora Sensor Node-LSN50 refer https://wiki.dragino.com/index.php?title=Lora_Sensor_Node-LSN50
 2. Dragino gateway
 3. RPi 3B
