@@ -16,4 +16,4 @@ Software:
 1. STM32 HAL library to interface with Lora end node
 2. Python for web server https://www.thethingsnetwork.org/docs/applications/python/ to listen to TTN server node intrgration
 3. MySQL using python for data base within server
-4. QtCreater/Xcode for GUI development only IOS support, android users can f**k themselves!
+4. QtCreater/Xcode for GUI development IOS and android  support, good luck!
