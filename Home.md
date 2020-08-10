@@ -10,7 +10,7 @@ High level idea is to :
 Hardware:
 1. Lora Sensor Node-LSN50 https://wiki.dragino.com/index.php?title=Lora_Sensor_Node-LSN50
 2. Dragino gateway setup TTN server https://wiki.dragino.com/index.php?title=Connect_to_TTN
-3. Start with server on ubuntu on PC later port to RPi (https://dsmr-reader.readthedocs.io/en/v4/index.html)
+3. Start with server on ubuntu on PC later port to RPi (https://dsmr-reader.readthedocs.io/en/v4/index.html) (https://github.com/balenalabs/balena-sense)
 4. AM2315- Encased I2C Temperature/Humidity sensor
 
 Software:
