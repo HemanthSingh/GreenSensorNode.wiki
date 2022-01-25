@@ -1,7 +1,7 @@
 # Welcome to the GreenSensorNode wiki!
 ### Indoor farming becomes increasingly popular in this era. Climate data is important to be monitored for a good crop yield. Upon failure of yield one would like to know what went wrong. Data acquisition and visibility of environment at low cost is the goal of this project. Anyone could buy a Node, gateway and get an access to application that provides data and trends of the environment (Green Node). Sensors are like sense organs more sensors will result in better understanding of the environment. Scalability is the heart of this project one can easily scale up by adding new sensors. 
 
-High level idea is to :
+High level tasks are :
 1. Temperature and humidity data acquisition (I2C),
 2. Transmit to LoRa TTN gateway,
 3. Setup web server,
