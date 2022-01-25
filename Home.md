@@ -1,4 +1,5 @@
-Welcome to the GreenSensorNode wiki!
+# Welcome to the GreenSensorNode wiki!
+Indoor farming becomes increasingly popular in this era. Climate data is important to be monitored for a good crop yield. Upon failure of yield one would like to know what went wrong. Data acquisition at low cost for consumer market is the goal of this project. Anyone could buy a Node, gateway and get an access to application to information of the Green Node. Scalability is the heart of this project one can easily scale up by adding new sensors. Sensors are like sense organs more sensors will result in better understanding of the environment.
 
 High level idea is to :
 1. Temperature and humidity data acquisition (I2C),
